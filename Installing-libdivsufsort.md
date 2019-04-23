@@ -1,0 +1,24 @@
+# Ubuntu
+Ubuntu comes with libdivsufsort natively in its repo. To install, run:
+`sudo apt install libdivsufsort-dev`
+
+# Red Hat based Linux distributions
+For other Linux distributions than Ubuntu, libdivsufsort needs to be installed separately.
+
+Set `LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib` to link to shared libraries located in /usr/local/bin. Note that this is only valid for this shell session.
+
+Edit `/etc/ld.so.conf` to add on a newline: `/usr/local/lib` to make it permanent. It will then look something like:
+```
+include ld.so.conf.d/*.conf
+/usr/local/lib
+```
+
+Then run:
+```
+ldconfig
+git clone https://github.com/y-256/libdivsufsort
+mkdir libdivsufsort/build
+cd libdivsufsort/build
+cmake -DCMAKE_BUILD_TYPE="Release" -DCMAKE_INSTALL_PREFIX="/usr/local" ..
+make && sudo make install
+```
