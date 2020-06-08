@@ -1,5 +1,6 @@
 # Ubuntu
 Ubuntu comes with libdivsufsort and bzlib natively in its repo. To install, run:
+
 `sudo apt install libdivsufsort-dev libbz2-dev`
 
 # Red Hat based Linux distributions
