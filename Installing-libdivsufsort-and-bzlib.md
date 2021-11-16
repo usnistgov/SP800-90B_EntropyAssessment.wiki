@@ -17,7 +17,7 @@ include ld.so.conf.d/*.conf
 Then run:
 ```
 ldconfig
-git clone https://github.com/y-256/libdivsufsort
+git clone --depth=1 https://github.com/y-256/libdivsufsort
 mkdir libdivsufsort/build
 cd libdivsufsort/build
 cmake -DCMAKE_BUILD_TYPE="Release" -DCMAKE_INSTALL_PREFIX="/usr/local" ..
