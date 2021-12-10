@@ -1,7 +1,15 @@
 # Ubuntu
 Ubuntu comes with libdivsufsort and bzlib natively in its repo. To install, run:
 
-`sudo apt install libdivsufsort-dev libbz2-dev`
+```
+sudo apt-get install libdivsufsort-dev libbz2-dev
+```
+
+To install [GMP MPFR](https://www.mpfr.org/index.html) use the following:
+
+```
+sudo apt-get install libmpfr6 libmpfr-dev
+```
 
 # Red Hat based Linux distributions
 For other Linux distributions than Ubuntu, libdivsufsort needs to be installed separately.
@@ -9,12 +17,14 @@ For other Linux distributions than Ubuntu, libdivsufsort needs to be installed s
 Set `LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib` to link to shared libraries located in /usr/local/bin. Note that this is only valid for this shell session.
 
 Edit `/etc/ld.so.conf` to add on a newline: `/usr/local/lib` to make it permanent. It will then look something like:
+
 ```
 include ld.so.conf.d/*.conf
 /usr/local/lib
 ```
 
 Then run:
+
 ```
 ldconfig
 git clone --depth=1 https://github.com/y-256/libdivsufsort
