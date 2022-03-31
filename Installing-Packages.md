@@ -12,6 +12,13 @@ sudo apt-get install libmpfr6 libmpfr-dev
 ```
 
 # Red Hat based Linux distributions
+
+Packaged dependencies can be installed with
+
+```
+sudo yum install jsoncpp-devel openssl-devel mpfr-devel bzip2-devel
+``` 
+
 For other Linux distributions than Ubuntu, libdivsufsort needs to be installed separately.
 
 Set `LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib` to link to shared libraries located in /usr/local/bin. Note that this is only valid for this shell session.
