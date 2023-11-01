@@ -40,3 +40,5 @@ cd libdivsufsort/build
 cmake -DCMAKE_BUILD_TYPE="Release" -DCMAKE_INSTALL_PREFIX="/usr/local" ..
 make && sudo make install
 ```
+
+To enable 64-bit `libdivsufsort` for large (>256MB) files, you may need to build `libdivsufsort` with `BUILD_DIVSUFSORT64=YES`.
