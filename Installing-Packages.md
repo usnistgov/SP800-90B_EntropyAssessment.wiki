@@ -16,7 +16,7 @@ sudo apt-get install libmpfr6 libmpfr-dev
 Packaged dependencies can be installed with
 
 ```
-sudo yum install jsoncpp-devel openssl-devel mpfr-devel bzip2-devel
+sudo yum install jsoncpp-devel openssl-devel mpfr-devel gmp-devel bzip2-devel 
 ``` 
 
 For other Linux distributions than Ubuntu, libdivsufsort needs to be installed separately.
